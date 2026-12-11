@@ -415,9 +415,8 @@
     "samples": [
       {
         "name": "TELEFUTURO",
-        "url": "lDg4zH0taQzbjcJ6t61gFptF85PwzWEZgKcV1xib6GsgJgBb4iPJ/j2H/iE2uHozBzpLWOq9/KGrp2hTUUVfKg3ewmFLnn5rXlw+YgR60YkW+4/bousATMfVTNm/4IjZ",
-        "type": "CLEARKEY",
-        "drm_license_uri": "Cr+9pvmWvCMo1XRsHXiVwejLb7dKNL/uZWt9WtX/uHuavh/52YVObIaY1E9lgmHXj/2f7pCLibtpd5W/N9mCjvCbKK56gOZ/idRSTxxIt9A3P1Sgz+z6v9wuhU5FtdqerRLt0VlekrBR4VmNbqTN4DfWvLJd7M/rJ2rwgtFEAeI=",
+        "url": "lDg4zH0taQzbjcJ6t61gFptF85PwzWEZgKcV1xib6GsgJgBb4iPJ/j2H/iE2uHozBzpLWOq9/KGrp2hTUUVfKg3ewmFLnn5rXlw+YgR60Ynu4glEDkDIJfFoywTs3NOw",
+        "type": "HLS",
         "icono": "https://clarovideocdn8.clarovideo.net/CVPERU/PELICULAS/TELEFUTURO/EXPORTACION_WEB/SS/TELEFUTURO_t-290x163.png"
       },
       {
@@ -940,10 +939,14 @@
       },
       {
         "name": "SBT",
-        "url": "lUqEozjbGwzJdGqhKKQZFCznbG89JcoiooZpCWuTPByVWIUXap6k/830bxUj02jaicDWyGQXkmEd61M2M+XcPCrbGFApknRad8fHRDTN8+IU/71BTn51nGd64LYod0W0",
+        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3zcgH0Sp4nlWj5u69DqvS7w==",
         "type": "CLEARKEY",
         "icono": "https://brazil.mom-gmr.org/uploads/tx_lfrogmom/media/7012-1071_import.png",
-        "drm_license_uri": ""
+        "headers": {
+          "Referer": "https://embedtv-2.icu/",
+          "Origin": "https://embedtv-2.icu",
+          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)"
+        }
       },
       {
         "name": "TV BAND",
