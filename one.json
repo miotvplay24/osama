@@ -938,17 +938,6 @@
         }
       },
       {
-        "name": "SBT",
-        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3zcgH0Sp4nlWj5u69DqvS7w==",
-        "type": "CLEARKEY",
-        "icono": "https://brazil.mom-gmr.org/uploads/tx_lfrogmom/media/7012-1071_import.png",
-        "headers": {
-          "Referer": "https://embedtv-2.icu/",
-          "Origin": "https://embedtv-2.icu",
-          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)"
-        }
-      },
-      {
         "name": "TV BAND",
         "url": "hTjbe3l81Ne+ess5NGSYTyc5iVsNk2QKGKFltHBPay3yxCXcDiViZbGV8KZmYMwwFpn/Q5MDAEQaFleIxKr5XCUMjBm/RVEJjxFhdNXqHZsQLvwJqgrfGfcPXiQdRTOB",
         "type": "CLEARKEY",
@@ -956,32 +945,14 @@
         "drm_license_uri": ""
       },
       {
-        "name": "BAND SPORTS",
-        "url": "fA6DxsS+6gJa5Umive9j6wx0r3f2ZSmjaXP24dW4ZAKr94jUpeC8T7EGDCSnNQGP",
+        "name": "BAND MINAS",
+        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3kWQHMonAXeCltM66PXVDYQ==",
         "type": "HLS",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png"
-      },
-      {
-        "name": "GLOBO NEWS",
-        "url": "osV6W6d6mpHetbeFtdJg60Fi1sKd1+oYQjcTk+pSoq8Cm59cQXLFMgXbT51j6yH+xaHOgplss/Tkr7AgCmwCPQ==",
-        "type": "HLS",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Logotipo_da_GloboNews.png/960px-Logotipo_da_GloboNews.png"
-      },
-      {
-        "name": "CNN BRASIL",
-        "url": "osV6W6d6mpHetbeFtdJg60Fi1sKd1+oYQjcTk+pSoq8KwE2TlmAnXfKuq9NOZmB+xaHOgplss/Tkr7AgCmwCPQ==",
-        "type": "HLS",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/CNN_Brasil.svg/1280px-CNN_Brasil.svg.png"
-      },
-      {
-        "name": "SBT",
-        "url": "bxZurMolN9WPlbPInITxG9tFf1CD689X3yc+nXohwimi5FDId5crqfzLBw/AFgp9QI5Zr8jcHvsdqYIfQzbB2mQRz+g7ziKiOY1NiamHwv4=",
-        "type": "HLS",
-        "icono": "https://i.postimg.cc/LsNzN35D/images-1.jpg",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png",
         "headers": {
-          "Referer": "https://embedtv-2.icu/",
-          "Origin": "https://embedtv-2.icu",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)",
+          "acceptencoding": "gzip, deflate",
+          "connection": "Keep-Alive"
         }
       },
       {
@@ -996,25 +967,47 @@
         }
       },
       {
+        "name": "SBT",
+        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3zcgH0Sp4nlWj5u69DqvS7w==",
+        "type": "HLS",
+        "icono": "https://brazil.mom-gmr.org/uploads/tx_lfrogmom/media/7012-1071_import.png",
+        "headers": {
+          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)",
+          "acceptencoding": "gzip, deflate",
+          "connection": "Keep-Alive"
+        }
+      },
+      {
+        "name": "SBT",
+        "url": "bxZurMolN9WPlbPInITxG9tFf1CD689X3yc+nXohwimi5FDId5crqfzLBw/AFgp9QI5Zr8jcHvsdqYIfQzbB2mQRz+g7ziKiOY1NiamHwv4=",
+        "type": "HLS",
+        "icono": "https://i.postimg.cc/LsNzN35D/images-1.jpg",
+        "headers": {
+          "Referer": "https://embedtv-2.icu/",
+          "Origin": "https://embedtv-2.icu",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+        }
+      },
+      {
         "name": "GLOBO AMAZONICA",
-        "url": "ohLV9hfnX5qwZg3azI0W9La1we1+OwekrZSQM4+KY6+uaFs35rKBCw+fzut9p8G+",
+        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3XpP1VdTkqg3vG6AWle6cZQ==",
         "type": "HLS",
         "icono": "https://i.postimg.cc/NjxJvTL9/download-17.jpg",
         "headers": {
           "Referer": "https://rdcplayer.online/",
           "Origin": "https://rdcplayer.online",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)"
         }
       },
       {
         "name": "GLOBO SP",
-        "url": "fA6DxsS+6gJa5Umive9j6/wWyHyiZnSugxFsR3s0idXvQyiQMunNCKbkpgzbtvSC",
+        "url": "JTHPavkwABFRQ8xY3Ov+xmslgRZcBadcAkXmbCrgasaanzmAY0vVP/0MP7QGvsQ3XpP1VdTkqg3vG6AWle6cZQ==",
         "type": "HLS",
         "icono": "https://i.postimg.cc/NjxJvTL9/download-17.jpg",
         "headers": {
           "Referer": "https://embedcanaistv.com/",
           "Origin": "https://embedcanaistv.com",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36"
+          "User-Agent": "com.phdapps.mivt/40 (Linux; U; Android 13; es_US; ZTE 7060; Build/TP1A.220624.014; Cronet/159.0.8154.33)"
         }
       },
       {
